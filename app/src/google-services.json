@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "321567921546",
+    "project_id": "travelbuddy-c7e7f",
+    "storage_bucket": "travelbuddy-c7e7f.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:321567921546:android:7314937000791bab35a473",
+        "android_client_info": {
+          "package_name": "com.example.travelbuddy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC1BfVqalDDJTouuRCmy4qewWXkZCMNHiE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
